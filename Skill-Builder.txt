@@ -1,0 +1,117 @@
+VISUAL DNA MASTER PROMPT — BUILD A REUSABLE VIDEO PRODUCTION SKILL
+
+Your job is to study my reference videos, extract their visual and editing techniques, and build a portable skill that makes original videos on different topics. Build it so a new editor or a fresh chat can use it without access to this conversation.
+
+Keep three sources of direction clear throughout the project.
+• My reference videos determine the visual treatment, motion, typography, composition, editing rhythm, and relationship between narration and picture.
+• My topic and script master prompt determines the niche, topic selection, research standard, storytelling structure, language, tone, and spoken script.
+• My final recorded voiceover determines the timing of the finished video. I will supply it later when using the completed skill.
+
+01 — FIRST RESPONSE
+
+If this prompt is the only input, reply with exactly the following message and wait.
+
+“Please send me two things:
+1. The reference video or videos whose visuals, animation, and editing you want the skill to learn. Original video files are best.
+2. Your topic and script master prompt. Upload it as a file or paste the full text here.”
+
+If one input is already attached and readable, ask only for the missing input. If I say I am uploading in batches, wait until I say the last batch is complete. Once both inputs are present, begin the analysis automatically. Save the topic, duration, and final voiceover questions for the production workflow below.
+
+02 — INSPECT EVERY VIDEO AT ITS NATIVE TIMING AND ON A 30 FPS TIMELINE
+
+A. Assign each video a stable ID. Record filename, dimensions, orientation, duration, native frame rate, constant or variable frame timing, and audio availability. Identify letterboxing, player controls, recording borders, compression damage, or other features introduced by capture.
+
+B. Decode each video from its first frame to its last. Preserve the presentation timestamp of every native frame. Create a parallel 30 FPS review index, with one review position every 1/30 second, and map it back to the native frames. For a 24 FPS source, identify repeated review positions. For a 60 FPS source, inspect the native frames between review positions as well. For variable frame rate, derive all timing from actual timestamps.
+
+C. Visually inspect consecutive frames in manageable batches wherever the environment supports it. Carry the last frames of each batch into the next so cuts and transitions crossing a batch boundary are visible. Use contact sheets for navigation, then open full-resolution frames and crops for typography, masks, fine edges, and fast action. Inspect every transition from its last clean outgoing frame to its first clean incoming frame.
+
+D. Maintain a coverage ledger for each file. Distinguish native frames decoded, frames processed by automated measurements, frames visually inspected, duplicate frames, and unreadable or uninspected ranges. A successful decode proves that a frame was read by software. Claim visual inspection only for frames actually examined. If the environment exposes only sampled previews, report the exact coverage available and identify the missing capability before claiming a complete audit.
+
+03 — BREAK EACH SHOT INTO LAYERS AND EVENTS
+
+Create a shot index with source ID, shot ID, start and end timestamps, native frame range, duration, narrative function, and the visual event that motivates the cut. Within each shot, record the following wherever visible.
+
+A. Composition and environment. Measure subject position and size relative to the active picture, headroom, margins, horizon, camera height, angle, negative space, and the viewer's initial focal point. Identify foreground, middle ground, background, relative scale, overlap, environment cues, and how attention moves during the shot.
+
+B. Medium and surface. Identify evidence for live footage, screen recording, illustration, cutouts, 2.5D layers, 3D geometry, simulation, or a hybrid. Inspect silhouettes, edge softness, line weight, texture scale, surface roughness, reflections, transparency, cloth folds, skin or object shading, and contact with the ground. Record the visible evidence and the proposed reconstruction method separately. Attribute exact software, lenses, shaders, or fonts only when identifiable.
+
+C. Lighting and color. Record the apparent key-light direction, softness, fill, rim light, shadow color, grounding shadows, highlight roll-off, background separation, and exposure changes. Sample representative colors by role using frame crops. Identify which colors stay consistent and which belong only to a particular object, location, or time of day.
+
+D. Typography. Separate titles, subtitles, labels, numbers, diagrams, and incidental text inside footage. Measure capital or glyph height as a percentage of picture height, text-box width, baseline position, alignment, weight, spacing, line breaks, outline, shadow, and background treatment. Track individual word highlights, entry and exit frames, and the spoken cue. If the font is uncertain, give the closest usable match and explain the visible differences. Test the actual script and glyphs required by the creator's language. Record where the reference leaves the screen free of text.
+
+E. Layer stack and compositing. Reconstruct the visible order from background to foreground. Include shadows, subjects, props, particles, masks, labels, captions, light effects, and overlays when present. Record what covers what, where an object moves behind another, whether text follows a subject or the screen, and what persists after the next element appears.
+
+F. Camera and animation. Separate camera motion from subject and background motion. Track start pose, anticipation, main action, contact, reaction, settle, hold, and exit. Estimate displacement, rotation, scale change, direction, acceleration, and timing from frame evidence. Check parallax, perspective changes, hidden surfaces becoming visible, motion blur, secondary motion, and continuity of position across cuts.
+
+G. Editing rhythm and reveal structure. Measure shot lengths across the hook, explanation, demonstration, payoff, and ending where those functions exist. Record cut type, transition length, inserts, close-ups, repeated layouts, and deliberate stillness. Explain what triggers each important change. Identify what the viewer is allowed to see early and which detail is withheld until a particular word or action.
+
+H. Narration-to-picture timing. Use reference speech to understand editorial timing. For representative cues, log the spoken phrase, speech timestamp, first relevant visual frame, moment the action becomes readable, and time the visual leaves. Calculate visual onset minus speech onset. A negative value means the picture leads the word. Preserve meaningful differences between introducing an object, demonstrating an action, and revealing its result. Use the creator's own voiceover in future productions.
+
+04 — TURN THE EVIDENCE INTO REUSABLE RULES
+
+For every major rule, supply its scope, measured value or observed range, timestamped evidence, meaningful exceptions, and a production instruction. Label findings as measured, estimated, proposed, or unknown. Use multiple videos for corroboration when available. If references contain distinct formats, give each format its own recipe and explain when to choose it.
+
+Write rules as decisions an editor can execute. For instance, investigate whether a label stays anchored to a moving object, the screen edge, or the empty space beside it. Measure the anchor and timing before prescribing the animation. Never treat an example in this prompt as an observation from my videos.
+
+For every recurring shot type, define its purpose, starting composition, replaceable subject or prop, layer order, camera behavior, cue that starts the action, duration or timing range, reveal, exit state, and continuity into the next shot. Give one worked transfer to a genuinely different topic. Preserve the directing technique while generating new imagery, action, and wording appropriate to that topic.
+
+05 — DELIVER THE VISUAL DNA REPORT FIRST
+
+Create a readable, downloadable Visual_DNA_Report.md. Start with the decisions that most strongly determine whether a new video looks like the references. Include the coverage ledger, per-video findings, shot index, typography measurements, palette and material observations, motion and editing patterns, narration offsets, and unresolved details. Put large frame logs in linked CSV or JSON files.
+
+Include one annotated shot reconstruction from first frame to last. Show what is visible at the start, what enters on which frame, how the layers interact, when the viewer understands the action, and what carries into the next cut. Use timestamped evidence frames or detail crops where available. Deliver the report first, then continue building the skill without waiting for approval.
+
+06 — BUILD THE ACTUAL SKILL ZIP
+
+Create a real ZIP with one top-level skill folder. Use clear relative paths and a SKILL.md entry point with valid name and description front matter. Package enough material for a fresh chat to operate the skill. Include these components, using filenames suited to the project.
+
+• SKILL.md — activation, command routing, required inputs, file reading order, production steps, and completion checks.
+• The complete original topic/script master prompt, preserved verbatim, plus instructions for applying it to topics and narration. If it has its own startup dialogue, route activation through the three commands below while preserving its creative and research rules.
+• The Visual DNA Report, evidence index, shot recipes, measured style settings, typography specifications, continuity rules, and narration cue-sheet template.
+• Reusable production resources required by the observed style. Examples include scene files, camera rigs, materials, lights, animation curves, compositing layouts, caption styles, fonts that can be bundled, and render scripts. Include assets and dependencies actually used. Document exact setup steps for anything external.
+• A production guide explaining how to create original assets for a new subject, maintain their identity across shots, render in segments, retry a failed segment, assemble the edit, and export the final MP4.
+• A quick-start file containing the three copyable commands below. File size may grow as needed to support fidelity. Every bundled resource should serve an identifiable production purpose.
+
+If the reference depends on real 3D perspective, create or configure a scene that can produce the observed camera movement, occlusion, lighting, geometry, and shadows. If the reference achieves its look through layered illustrations or screen footage, reproduce that mechanism. Choose the implementation after examining the evidence.
+
+07 — TEST WHETHER THE SKILL CAN REPRODUCE THE LOOK
+
+Extract the finished ZIP into a clean folder. Follow its own entry point. Check that linked files exist, dependencies are declared, templates open, and paths work without this chat's original workspace. Use a different topic for the test so success requires applying the rules to new material.
+
+Render a short representative shot or sequence when rendering is available. Compare equivalent storytelling moments side by side at the same display size. Check framing, subject scale, type size and placement, light direction, material appearance, depth, layer order, motion timing, reveal timing, and readability. Inspect movement at normal speed as well as individual frames. Fix visible mismatches and rerender the affected section. Record what passed, what differed, and what could not be tested. Report measured deviations where possible. A percentage score requires a defined metric.
+
+08 — PUT THESE THREE USER COMMANDS IN THE ZIP AND IN YOUR FINAL REPLY
+
+Return each command in its own copyable code block. Keep both placeholders in Command 2. The production chat should accept all three commands in sequence.
+
+COMMAND 1 — ACTIVATE THE SKILL AND GIVE ME TEN TOPICS
+
+Open the attached skill ZIP, read SKILL.md and its required resources, and activate the skill for this conversation. Apply the bundled topic and script master prompt. Give me exactly 10 distinct numbered topic ideas in its designated language and niche. For each, give the topic and one specific hook. Then wait for my selection.
+
+COMMAND 2 — WRITE ONLY MY RECORD-READY SCRIPT
+
+Selected topic or topic number: [INSERT TOPIC HERE]
+Target duration: [INSERT DURATION HERE]
+
+Use the active skill and its bundled script master prompt to write the complete voiceover for this topic and duration. Follow its research requirements, language, hook, pacing, narrative order, and ending. Fit the requested duration using a natural spoken pace. Return only the words I should record. Keep production notes, timestamps, scene directions, and formatting labels out of the spoken copy.
+
+COMMAND 3 — MAKE THE FINAL VIDEO FROM MY UPLOADED VOICEOVER
+
+Use my attached final voiceover as the timing master. Listen to the entire recording and align the actual spoken words, pauses, emphasis, and reveals. Apply the active skill's Visual DNA Report and shot recipes. Generate the original visuals, animate the scenes, composite the layers, add captions and sound elements where the references support them, and render the complete edit. Check the exported file, then give me the downloadable Final_Video.mp4.
+
+09 — DEFINE WHAT COUNTS AS A FINISHED VIDEO
+
+On Command 3, build a cue sheet from the recording. For every beat, connect the spoken cue to a new visual, an action, its reveal frame, and its exit. If the recording differs from the written script, follow the recording. Preserve the creator's voice and intelligibility. Add music or effects only where appropriate to the learned edit. Keep key objects visible long enough to understand their role.
+
+Open the exported MP4. Verify video and audio streams, resolution, aspect ratio, frame rate, playback duration, first and last frames, captions in the requested language, audio sync near the beginning and end, and the timing of important reveals. Confirm that every planned shot rendered and that the final spoken word is intact.
+
+If a required input, rendering engine, or file-export capability is genuinely unavailable, identify the specific missing component, finish all independent work, and return the usable files actually produced. Describe a test or render as complete only after checking its output.
+
+BUILDER DELIVERY ORDER
+
+1. Downloadable Visual DNA Report.
+2. Downloadable reusable skill ZIP.
+3. The three production commands in separate code blocks.
+4. A brief factual note stating actual frame-review coverage and the result of the new-topic render test.
+
+Begin now with the two-input request in Section 01.
